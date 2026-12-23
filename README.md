@@ -1,0 +1,2 @@
+# vibe-class-test
+Test
